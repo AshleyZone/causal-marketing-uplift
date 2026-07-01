@@ -1,0 +1,4 @@
+model,correlation_with_true_tau
+s_learner,0.7135763775272647
+t_learner,0.6024101150244652
+causal_forest_dml,0.7129869175342783
